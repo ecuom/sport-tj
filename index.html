@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f1fb">
+<title>Тётя Женя · зарядка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <h1 class="wave" id="wave" aria-label="С Новым годом, тётя Женя!">С Новым годом, тётя&nbsp;Женя!</h1>
+    <p class="lead">Здесь собраны видео для утра, спины и растяжки. Выбирай, что хочется сегодня.</p>
+    <a class="mag" id="mag" href="#classes"><span class="mag-lbl" id="magLbl">Выбрать занятие <i class="arr"></i></span></a>
+  </div>
+  <div class="hero-photo reveal"><img src="img/mat.jpg" alt="" width="1400" height="1050" fetchpriority="high"></div>
+</header>
+
+<main id="classes" class="classes">
+  <div class="tabs-wrap" id="tabsWrap">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Категории">
+      <span class="pill" id="pill" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <section class="panel">
+    <div class="banner" id="banner">
+      <img id="bannerImg" alt="">
+      <h2 id="catTitle"></h2>
+    </div>
+    <ul class="list" id="list"></ul>
+  </section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Видео" aria-hidden="true">
+  <div class="sheet-bar">
+    <h3 id="sheetTitle"></h3>
+    <button class="close" id="close" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="stage" id="stage"></div>
+</div>
+
+<script src="videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

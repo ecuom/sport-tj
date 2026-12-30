@@ -41,7 +41,6 @@ window.CATEGORIES = [
   {
     id: "power", title: "С гантелями", img: "img/dumb.jpg", pos: "50% 25%",
     videos: [
-      { title: "Силовая", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/silovaya.mp4" },
       { title: "Подтянутые ручки", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/ruchki.mp4" },
       { title: "Силовая для ягодиц", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/silovaya-yagoditsy.mp4" }
     ]

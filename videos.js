@@ -30,8 +30,9 @@ window.CATEGORIES = [
     ]
   },
   {
-    id: "core", title: "Таз и суставы", img: "img/core.jpg", pos: "70% 30%",
+    id: "core", title: "Кор и таз", img: "img/core.jpg", pos: "70% 30%",
     videos: [
+      { title: "Кор", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/kor.mp4" },
       { title: "Тазовое дно", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tazovoe-dno.mp4" },
       { title: "Тазобедренные суставы", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs.mp4" },
       { title: "Тазобедренные суставы, часть 2", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs1.mp4" }

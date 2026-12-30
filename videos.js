@@ -34,8 +34,7 @@ window.CATEGORIES = [
     videos: [
       { title: "Тазовое дно", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tazovoe-dno.mp4" },
       { title: "Тазобедренные суставы", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs.mp4" },
-      { title: "Тазобедренные суставы, часть 2", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs1.mp4" },
-      { title: "Тазобедренные суставы, ягодицы", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs2.mp4" }
+      { title: "Тазобедренные суставы, часть 2", file: "https://github.com/ecuom/sport-tj/releases/download/v1.0.0/tbs1.mp4" }
     ]
   },
   {
